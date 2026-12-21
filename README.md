@@ -38,6 +38,6 @@ BSc Computer Science & IT, University of Narowal (2020 - 2024)
 
 ## Connect
 
-Portfolio: https://hammadn1313.github.io
+Portfolio: https://hammadnasir1313.github.io/hammadn1313.github.io/
 
 LinkedIn: https://www.linkedin.com/in/hammad-nasir-6b1770284
